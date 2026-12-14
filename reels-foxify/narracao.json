@@ -1,7 +1,7 @@
 {
   "voz": "pt-BR-AntonioNeural",
   "velocidade": "-4%",
-  "tom": "-8Hz",
+  "tom": "-2Hz",
 
   "_vozes_disponiveis": [
     "pt-BR-ThalitaMultilingualNeural (feminina, mais expressiva)",
@@ -32,7 +32,7 @@
       "fim": 18.4,
       "texto": "Agora imagina: o WhatsApp lembrando seus clientes SOZINHO!",
       "velocidade": "+0%",
-      "tom": "-5Hz"
+      "tom": "-2Hz"
     },
     {
       "inicio": 18.5,
