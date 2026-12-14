@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Gerar narração (texto e voz)",
+      "detail": "Lê narracao.json e cria foxify-reels-barbearia-narrado.mp4",
+      "type": "shell",
+      "command": "python gerar_narracao.py",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "clear": true
+      }
+    },
+    {
+      "label": "Renderizar animação (legendas/visual) + narração",
+      "detail": "Use depois de mudar barbearia-reels.html. Leva uns 3 minutos.",
+      "type": "shell",
+      "command": "node renderizar_video.js; if ($?) { python gerar_narracao.py }",
+      "presentation": {
+        "reveal": "always",
+        "clear": true
+      }
+    },
+    {
+      "label": "Abrir prévia da animação no navegador",
+      "type": "shell",
+      "command": "Start-Process barbearia-reels.html",
+      "presentation": {
+        "reveal": "never"
+      }
+    }
+  ],
+  "options": {
+    "shell": {
+      "executable": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-Command"
+      ]
+    }
+  }
+}

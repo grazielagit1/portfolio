@@ -1,0 +1,53 @@
+{
+  "voz": "pt-BR-AntonioNeural",
+  "velocidade": "-4%",
+  "tom": "-8Hz",
+
+  "_vozes_disponiveis": [
+    "pt-BR-ThalitaMultilingualNeural (feminina, mais expressiva)",
+    "pt-BR-FranciscaNeural (feminina)",
+    "pt-BR-AntonioNeural (masculina)"
+  ],
+  "_dicas": [
+    "velocidade: '-10%' fala mais devagar, '+15%' mais rapido",
+    "tom: '+10Hz' mais agudo e animado, '-5Hz' mais grave e serio",
+    "cada fala pode ter sua propria 'velocidade' e 'tom', que valem so para ela",
+    "inicio e fim: segundos do video em que a fala acontece",
+    "pontuacao muda a entonacao: '...' faz pausa, '!' anima, '?' vira pergunta"
+  ],
+
+  "falas": [
+    {
+      "inicio": 0.3,
+      "fim": 6.0,
+      "texto": "Quanto dinheiro a minha barbearia perde com faltas todo mês"
+    },
+    {
+      "inicio": 6.1,
+      "fim": 14.3,
+      "texto": "Faz a conta: duas faltas por dia, vezes quarenta, vezes vinte e seis dias... Dois mil e oitenta reais perdidos!"
+    },
+    {
+      "inicio": 14.4,
+      "fim": 18.4,
+      "texto": "Agora imagina: o WhatsApp lembrando seus clientes SOZINHO!",
+      "velocidade": "+0%",
+      "tom": "-4Hz"
+    },
+    {
+      "inicio": 18.5,
+      "fim": 28.2,
+      "texto": "Essa automação faz com que o cliente receba o lembrete, confirma... e, se alguém desmarcar, a lista de espera já fica sabendo."
+    },
+    {
+      "inicio": 28.3,
+      "fim": 36.0,
+      "texto": "E o site? Sai aquele site lento e confuso... e entra um site rápido, com agendamento no WhatsApp!"
+    },
+    {
+      "inicio": 36.2,
+      "fim": 43.4,
+      "texto": "Sites, landing pages e automações. Diagnóstico grátis? Link na bio!"
+    }
+  ]
+}

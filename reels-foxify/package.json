@@ -1,0 +1,11 @@
+{
+  "name": "foxify-reels",
+  "private": true,
+  "scripts": {
+    "video": "node renderizar_video.js",
+    "narracao": "python gerar_narracao.py"
+  },
+  "dependencies": {
+    "puppeteer-core": "^23.0.0"
+  }
+}
